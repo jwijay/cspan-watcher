@@ -131,7 +131,12 @@ dialog::backdrop{background:rgba(8,12,18,.62)}
 .plist{list-style:none;margin:0;padding:0}
 .plist li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px;padding:8px 0;align-items:start}
 .plist svg{color:var(--bill);margin-top:3px;display:block}
-@media (max-width:700px){.mean{grid-template-columns:minmax(0,1fr)}}
+.debate{display:grid;gap:18px}
+.deb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.side{background:var(--panel);border-radius:14px;padding:14px 16px}
+.side .who{display:block;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.side p{margin:0}
+@media (max-width:700px){.mean,.deb{grid-template-columns:minmax(0,1fr)}}
 .links{list-style:none;margin:0;padding:0}
 .links li{border-bottom:1px solid var(--rule)}
 .links a{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;padding:12px 0}
@@ -219,7 +224,7 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
 
 <footer class="band">
  <div class="in">
-  <p>Each story links to the C-SPAN program where it was discussed and to news reporting. "What it could mean for you" lists possible effects, not predictions, and doesn't take sides.</p>
+  <p>Each story links to the C-SPAN program where it was discussed and to news reporting. "The case for and against" names who holds each view. "What it could mean for you" lists possible effects, not predictions, and doesn't take sides.</p>
   <p id="refreshed">Refreshed daily at 4:47 AM Pacific time.</p>
  </div>
 </footer>
@@ -291,6 +296,22 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
     {
      "label": "DTN: Separate Renewable Fuel Standard vote",
      "url": "https://www.dtnpf.com/agriculture/web/ag/blogs/ethanol-blog/blog-post/2026/12/11/floor-vote-renewable-fuel-standard"
+    },
+    {
+     "label": "Stateline: Farm bill would delay SNAP cost shift",
+     "url": "https://stateline.org/2026/12/07/repub/farm-bill-deal-would-delay-increased-state-cost-share-for-nutrition-assistance/"
+    },
+    {
+     "label": "Transport Topics: Senators oppose E15 measure",
+     "url": "https://www.ttnews.com/articles/senate-group-opposes-e15"
+    },
+    {
+     "label": "Farms.com: Environmental groups oppose E15",
+     "url": "https://www.farms.com/ag-industry-news/environmental-groups-urge-senate-to-reject-year-round-e15-expansion-amid-climate-concerns-527.aspx"
+    },
+    {
+     "label": "DTN: Ranchers split on beef labels",
+     "url": "https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/farm-bill-revives-beef-cool-2008"
     }
    ],
    "markets": [
@@ -298,6 +319,23 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
    ],
    "prepare": [
     "Check your owner's manual before filling up with E15."
+   ],
+   "debate": [
+    {
+     "point": "Giving states more time on food aid costs",
+     "for": "Sen. Amy Klobuchar and anti-poverty groups say states need two more years to cut payment errors, or eligible families could lose food aid.",
+     "against": "The conservative House Freedom Caucus says the delay undoes a 2025 win and spares states with error-prone payments from paying more."
+    },
+    {
+     "point": "Selling E15 gasoline all year",
+     "for": "Ethanol groups and Midwest lawmakers say it gives drivers a cheaper choice and steady demand for corn growers.",
+     "against": "Six Republican senators say new fuel mandates hurt small refiners and drivers, and environmental groups warn of worse mileage and higher food prices."
+    },
+    {
+     "point": "Labels on imported beef",
+     "for": "Major cattle groups and the Meat Institute say the compromise answers rising beef imports without raising grocery prices.",
+     "against": "The rancher group R-CALF USA says it doesn't require labeling U.S. beef, so shoppers still can't tell what's American."
+    }
    ]
   },
   {
@@ -353,6 +391,13 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
    ],
    "prepare": [
     "If you need a passport or another federal service, try to get it done before mid-March."
+   ],
+   "debate": [
+    {
+     "point": "A short-term patch to March",
+     "for": "Senate Majority Leader John Thune and Speaker Mike Johnson said avoiding a shutdown came first, with little time left this year.",
+     "against": "Sens. Tammy Duckworth and Tim Kaine objected that it left out their plan to cut off money for offensive operations in Iran."
+    }
    ]
   },
   {
@@ -416,10 +461,25 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
     {
      "label": "House Rules Committee: Bill text",
      "url": "https://rules.house.gov/bill-text/text-hr-11244"
+    },
+    {
+     "label": "Federal News Network: House and Senate split on union rights",
+     "url": "https://federalnewsnetwork.com/defense-main/2026/12/house-senate-split-on-union-rights-in-dueling-ndaa-drafts/"
+    },
+    {
+     "label": "Government Executive: Why the 2025 order ended union rights",
+     "url": "https://www.govexec.com/workforce/2025/03/trump-order-aims-outlaw-most-government-unions-national-security-grounds/404113/"
     }
    ],
    "markets": [
     "Defense companies depend on the spending this bill allows."
+   ],
+   "debate": [
+    {
+     "point": "Union rights for civilian defense workers",
+     "for": "Federal worker unions back the House protection, though the largest, AFGE, calls it inadequate and wants cancelled contracts restored.",
+     "against": "The Trump administration ended these rights in 2025, citing national security, and the Senate version leaves the protection out."
+    }
    ]
   },
   {
@@ -475,6 +535,13 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
     {
      "label": "NARFE: How FISA held up the defense bill",
      "url": "https://www.narfe.org/blog/2026/12/14/ndaa-stalls-in-house-as-year-end-deadline-approaches/"
+    }
+   ],
+   "debate": [
+    {
+     "point": "Renewing searches without a warrant",
+     "for": "National Intelligence Director Jay Clayton says the tool has helped stop dozens of attacks and warns it could \"go dark\" if it lapses.",
+     "against": "Freedom Caucus members, Sens. Mike Lee and Rand Paul, and House Democrats on the Rules Committee want a warrant before Americans' data is searched."
     }
    ]
   },
@@ -535,6 +602,23 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
    ],
    "prepare": [
     "Families of high school athletes may want to learn the new rules before signing any NIL deal."
+   ],
+   "debate": [
+    {
+     "point": "Rules for paying athletes",
+     "for": "Sen. Ted Cruz, the NCAA and the Big Ten and SEC say it ends \"uncontrollable bidding wars\" and puts structure back in college sports.",
+     "against": "Rep. Lori Trahan and other Democrats say it caps what athletes can earn and is \"a giant giveaway to the NCAA.\""
+    },
+    {
+     "point": "A legal shield for the NCAA",
+     "for": "Backers say colleges need limited protection from antitrust suits to enforce the pay and transfer rules.",
+     "against": "Critics say lawsuits won athletes their biggest gains, and the shield would \"strip athletes of their legal rights.\""
+    },
+    {
+     "point": "Protecting smaller sports",
+     "for": "Cruz warns schools could cut half or more of women's and Olympic sports roster spots within five years without it.",
+     "against": "Some opponents note the protection covers only the larger Division I schools."
+    }
    ]
   },
   {
@@ -582,6 +666,13 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
    ],
    "prepare": [
     "Before a planned procedure, you can ask the hospital for its posted price."
+   ],
+   "debate": [
+    {
+     "point": "Price posting and drug middlemen",
+     "for": "Rep. Brett Guthrie and Rep. Richard Neal say it adds transparency and curbs \"abusive\" tactics by pharmacy benefit managers.",
+     "against": "Little public opposition was reported. It passed 358-6 under fast-track rules that allowed no amendments and 40 minutes of debate."
+    }
    ]
   },
   {
@@ -623,6 +714,13 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
    "prepare": [
     "Paying down credit card debt now could save money.",
     "If you plan to borrow soon, compare fixed-rate loans."
+   ],
+   "debate": [
+    {
+     "point": "Raising interest rates",
+     "for": "Fed Chair Kevin Warsh says inflation is \"too high\" and bringing it down is the Fed's job.",
+     "against": "President Trump wants lower rates, and ABC News reports higher borrowing costs could slow hiring after a weak November jobs report."
+    }
    ]
   },
   {
@@ -763,6 +861,13 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
      "label": "AP via OPB: Appeals court rules for Kelly",
      "url": "https://www.opb.org/article/2026/12/11/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders/"
     }
+   ],
+   "debate": [
+    {
+     "point": "Cutting Sen. Kelly's military pension",
+     "for": "Defense Secretary Pete Hegseth calls the video sedition, and Pentagon lawyers and one dissenting judge say retirees stay under military discipline.",
+     "against": "Kelly's lawyers call it \"textbook retaliation\" for protected speech, and two appeals judges agreed it likely violates free speech."
+    }
    ]
   },
   {
@@ -791,6 +896,17 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
     {
      "label": "CNN via WCVB: $350 million for subway gates",
      "url": "https://www.wcvb.com/article/hochul-350m-funding-nyc-subway-stations/74708234"
+    },
+    {
+     "label": "Boston Globe: How the new gates are working",
+     "url": "https://www.bostonglobe.com/2026/10/07/nation/subway-gates-deterred-fare-evasion-mta-says-more-will-be-installed/"
+    }
+   ],
+   "debate": [
+    {
+     "point": "Taller fare gates",
+     "for": "Gov. Kathy Hochul says fare beating takes money from trains and is linked to crime, and a pilot cut evasion about 35%.",
+     "against": "Some riders say the gates are slow and cause backups, and a budget watchdog notes gates don't touch bus fare evasion, which costs more."
     }
    ]
   },
@@ -834,6 +950,13 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
     {
      "label": "WTOC: House committee hears push for film credit",
      "url": "https://www.wtoc.com/2026/12/12/house-committee-hears-push-federal-film-tax-credit/"
+    }
+   ],
+   "debate": [
+    {
+     "point": "A federal film tax credit",
+     "for": "Ron Howard, SAG-AFTRA's Sean Astin and Rep. Jason Smith say it would keep film jobs and local spending from moving overseas.",
+     "against": "Some lawmakers worry about the national debt, and Rep. Lloyd Smucker objects to helping one industry when others are \"hurting just as much.\""
     }
    ]
   },
@@ -948,6 +1071,13 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
    ],
    "prepare": [
     "Small exporters can check whether their products can now sell in Vietnam tariff-free."
+   ],
+   "debate": [
+    {
+     "point": "Vietnam's tariff cuts",
+     "for": "Trade Representative Jamieson Greer says cutting tariffs on U.S. goods to zero creates \"a great new market\" for American farms and factories.",
+     "against": "AP reporting raises questions: the U.S. trade gap with Vietnam keeps growing, Chinese goods pass through it, and a Trump Tower won unusually fast approval."
+    }
    ]
   },
   {
@@ -976,6 +1106,21 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
     {
      "label": "Reuters via Korea Times: G20 and Turkey's F-35 path",
      "url": "https://www.koreatimes.co.kr/world/20261215/trump-opens-g20-florida-summit-with-trade-push-tensions-over-ukraine"
+    },
+    {
+     "label": "Greek Reporter: Rep. Bilirakis opposes F-35 sale",
+     "url": "https://greekreporter.com/2026/12/03/f-35-sale-turkey-bilirakis/"
+    },
+    {
+     "label": "Al Jazeera: Trump says he will consider F-35s for Turkey",
+     "url": "https://www.aljazeera.com/2026/7/7/trump-says-will-lift-sanctions-on-turkiye-consider-selling-f-35s"
+    }
+   ],
+   "debate": [
+    {
+     "point": "F-35 jets for Turkey",
+     "for": "President Trump says Turkey agreed to give up its Russian air-defense system, clearing the way for a jet it has long wanted.",
+     "against": "Rep. Gus Bilirakis says flying the jet near Russian equipment risks U.S. secrets, and Israel's Benjamin Netanyahu warned in July it could upset the region's balance."
     }
    ]
   },
@@ -1034,6 +1179,13 @@ footer p{margin:0 0 6px;max-width:75ch;font-size:.92rem}
    ],
    "prepare": [
     "Budgeting a little extra for gas and heating could help this winter."
+   ],
+   "debate": [
+    {
+     "point": "Pulling out of the Iran war",
+     "for": "Rep. Thomas Massie says it's time to end a war the U.S. never should have entered, and Rep. Warren Davidson wants Congress's approval or an orderly wind-down.",
+     "against": "President Trump says the U.S. is winning and can't quit while Iran could get a nuclear weapon, and the White House warns of risks to troops."
+    }
    ]
   },
   {
@@ -1372,6 +1524,22 @@ function openItem(i){
   }
   st.appendChild(el('p', {style:'margin:0'}, i.standing));
   add(st);
+  if (i.debate && i.debate.length){
+    add(el('h4', null, 'The case for and against'));
+    const dv = el('div', {class:'debate'});
+    i.debate.forEach(d => {
+      const g = el('div');
+      if (d.point) g.appendChild(el('h5', {class:'grp'}, d.point));
+      const row = el('div', {class:'deb'});
+      [['Supporters say', d.for], ['Critics say', d.against]].forEach(([w, t]) => {
+        if (!t) return;
+        const c = el('div', {class:'side'}); c.appendChild(el('span', {class:'who'}, w)); c.appendChild(el('p', null, t)); row.appendChild(c);
+      });
+      g.appendChild(row); dv.appendChild(g);
+    });
+    add(dv);
+    add(el('p', {class:'note'}, 'Each side is summarized from the reporting linked below. Listing an argument does not mean this page agrees with it.'));
+  }
   add(el('h4', null, 'What it could mean for you'));
   const mean = el('div', {class:'mean'});
   const ch = el('div', {class:'change'});
